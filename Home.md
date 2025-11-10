@@ -1,5 +1,5 @@
 # Analog Devices HDL Wiki
 
-Please visit our wiki page at [wiki.analog.com](http://wiki.analog.com/resources/fpga).
+Please visit our wiki page at [HDL wiki](https://analogdevicesinc.github.io/hdl/).
 
-To find more information about the hdl projects in general check out our [HDL User Guide](http://wiki.analog.com/resources/fpga/docs/hdl). 
+To find more information about the company, check out [Analog Devices](https://www.analog.com/).
